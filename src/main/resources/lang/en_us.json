@@ -1,0 +1,12 @@
+{
+  "key.funnyutilsmod.mp3.play_pause": "MP3 Play / Pause",
+  "key.funnyutilsmod.mp3.stop": "MP3 Stop",
+  "key.funnyutilsmod.mp3.next": "MP3 Next Track",
+  "key.funnyutilsmod.mp3.prev": "MP3 Previous Track",
+  "key.funnyutilsmod.mp3.shuffle": "MP3 Toggle Shuffle",
+  "key.funnyutilsmod.mp3.seek_forward": "MP3 Seek +5s",
+  "key.funnyutilsmod.mp3.seek_back": "MP3 Seek -5s",
+  "key.funnyutilsmod.mp3.vol_up": "MP3 Volume Up",
+  "key.funnyutilsmod.mp3.vol_down": "MP3 Volume Down",
+  "key.funnyutilsmod.mp3.hud_toggle": "MP3 Toggle HUD"
+}

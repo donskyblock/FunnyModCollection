@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "funnyutilsmod",
+  "version": "${version}",
+  "name": "Funny Collection Mod",
+  "description": "minecrafter",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/funnyutilsmod/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "github.donskyblock.funnyutilsmod.client.FunnyutilsmodClient"
+    ],
+    "main": [
+      "github.donskyblock.funnyutilsmod.Funnyutilsmod"
+    ]
+  },
+  "mixins": [
+    "funnyutilsmod.mixins.json",
+    {
+      "config": "funnyutilsmod.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-language-kotlin": ">=${kotlin_loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
