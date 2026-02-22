@@ -12,6 +12,7 @@ class FunnyutilsmodClient : ClientModInitializer {
             command_handler.register()
             MP3Keybinds.register()
             Currently_Playing.register()
+            PuzzleFailFlash.register()
 
             PlaylistManagerHolder.instance.preloadAllPlaylistsAsync()
 
